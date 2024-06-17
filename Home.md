@@ -1,4 +1,4 @@
-## Documentação: Como Rodar o Projeto Radix Tech Challenge
+## Como Rodar o Projeto Radix Tech Challenge
 
 Este documento descreve os passos necessários para executar o projeto Radix Challenge localmente.
 
