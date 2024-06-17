@@ -26,34 +26,31 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
     * Camada de Processamento de Dados.
     * Camada de Apresentação.
 
-**5. Implementação**
-
-* Etapas detalhadas para implementar a solução.
-    * Modelagem do Banco de Dados.
-    * Desenvolvimento da API.
-    * Desenvolvimento da Tela de Visualização.
-    * Documentação.
-
-**6. [Componentes para o Futuro](https://github.com/willyandan/radix-challenge/wiki/Componentes-que-eu-gostaria-de-adicionar-no-futuro)**
+**5. [Componentes para o Futuro](https://github.com/willyandan/radix-challenge/wiki/Componentes-que-eu-gostaria-de-adicionar-no-futuro)**
 
 * Ideias para funcionalidades que podem ser implementadas em futuras versões da solução.
 
-**7. Explicando a Estrutura do Projeto**
+**6. Explicando a Estrutura do Projeto**
 
 * Detalhes sobre a organização do código e dos arquivos do projeto.
 
-**8. Frontend**
+**7. Frontend**
 
 * Descrição da interface do usuário e das tecnologias utilizadas no frontend.
 
-**9. Como Contribuir com o Projeto**
+**8. Como Contribuir com o Projeto**
 
 * Diretrizes para contribuir com o desenvolvimento da solução.
     * Adicionar novas features.
+        * Adicionar um Controller
+        * Adicionar uma rota
+        * Adicionar um caso de uso
+        * Adicionar um banco de dados
+        * Adicionar/Implementar um repositório
     * Corrigir bugs.
     * Refatorar código.
 
-**10. [Endpoints](https://github.com/willyandan/radix-challenge/wiki/Endpoints)**
+**9. [Endpoints](https://github.com/willyandan/radix-challenge/wiki/Endpoints)**
 
 * Documentação detalhada dos endpoints da API.
 
