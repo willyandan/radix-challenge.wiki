@@ -47,8 +47,8 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
       * Adicionar um caso de uso
       * Adicionar um banco de dados
       * Adicionar/Implementar um repositório
-    * Corrigir bugs.
-    * Refatorar código.
+   * Corrigir bugs.
+   * Refatorar código.
 
 **9. [Endpoints](https://github.com/willyandan/radix-challenge/wiki/Endpoints)**
 
