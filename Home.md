@@ -1,3 +1,72 @@
+# Introdução
+Este projeto visa construir uma infraestrutura completa para receber, processar e visualizar dados de sensores em tempo real para uma empresa do setor de óleo e gás. A solução engloba desde a modelagem do banco de dados, passando pela criação de APIs para ingestão de dados, até a construção de interfaces para visualização e análise.
+
+## Índice
+
+**1. [Introdução](https://github.com/willyandan/radix-challenge/wiki/Home/_edit#introdu%C3%A7%C3%A3o)**
+
+* Visão geral do projeto e seus objetivos.
+
+**2. Funcionalidades**
+
+* Resumo das principais funcionalidades da solução.
+    * Ingestão de dados em tempo real.
+    * Tratamento de lacunas de dados.
+    * Visualização de dados.
+    * Documentação detalhada.
+
+**3. Tecnologias Utilizadas**
+
+* Linguagens de programação, frameworks, bibliotecas e banco de dados utilizados na construção da solução.
+
+**4. Arquitetura**
+
+* Descrição da arquitetura em camadas da solução.
+    * Camada de Ingestão de Dados.
+    * Camada de Processamento de Dados.
+    * Camada de Apresentação.
+
+**5. Implementação**
+
+* Etapas detalhadas para implementar a solução.
+    * Modelagem do Banco de Dados.
+    * Desenvolvimento da API.
+    * Desenvolvimento da Tela de Visualização.
+    * Documentação.
+
+**6. [Componentes para o Futuro](https://github.com/willyandan/radix-challenge/wiki/Componentes-que-eu-gostaria-de-adicionar-no-futuro)**
+
+* Ideias para funcionalidades que podem ser implementadas em futuras versões da solução.
+
+**7. Explicando a Estrutura do Projeto**
+
+* Detalhes sobre a organização do código e dos arquivos do projeto.
+
+**8. Frontend**
+
+* Descrição da interface do usuário e das tecnologias utilizadas no frontend.
+
+**9. Como Contribuir com o Projeto**
+
+* Diretrizes para contribuir com o desenvolvimento da solução.
+    * Adicionar novas features.
+    * Corrigir bugs.
+    * Refatorar código.
+
+**10. [Endpoints](https://github.com/willyandan/radix-challenge/wiki/Endpoints)**
+
+* Documentação detalhada dos endpoints da API.
+
+**Observações:**
+
+* Este índice será atualizado à medida que novos tópicos forem adicionados à documentação.
+* A documentação está disponível em formato wiki no GitHub: [https://github.com/radixdlt/scrypto-challenges](https://github.com/radixdlt/scrypto-challenges).
+* Sinta-se à vontade para contribuir com a documentação abrindo issues ou pull requests no repositório.
+
+
+***
+
+
 ## Como Rodar o Projeto Radix Tech Challenge
 
 Este documento descreve os passos necessários para executar o projeto Radix Challenge localmente.
@@ -40,8 +109,13 @@ Este documento descreve os passos necessários para executar o projeto Radix Cha
    Execute o seguinte comando para preparar o husky:
    ```bash
    npm run prepare
-   ```   
-4. **Execute o projeto em desenvolvimento**
+   ```
+4. **Crie o arquivo .env**
+    Para definir as variáveis de ambiente como por exemplo a porta do projeto basta copiar o arquivo `.env.example` que contem todas as variaveis de ambiente do projeto.
+    ```bash
+    cp .env.example .env
+    ```
+5. **Execute o projeto em desenvolvimento**
 
    Para iniciar o projeto em modo de desenvolvimento, use o seguinte comando:
 
@@ -62,7 +136,7 @@ Este documento descreve os passos necessários para executar o projeto Radix Cha
    docker-compose up
    ```
 
-5. **Executar o projeto em produção (opcional)**
+6. **Executar o projeto em produção (opcional)**
 
    Para executar o projeto em um ambiente de produção, é recomendado compilar o código TypeScript para JavaScript antes de iniciar o servidor. Você pode fazer isso usando o seguinte comando:
 
