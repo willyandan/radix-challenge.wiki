@@ -7,7 +7,7 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
 
 * Visão geral do projeto e seus objetivos.
 
-**2. Funcionalidades**
+**2. [Funcionalidades](https://github.com/willyandan/radix-challenge/wiki/Funcionalidades)**
 
 * Resumo das principais funcionalidades da solução.
     * Ingestão de dados em tempo real.
@@ -15,11 +15,11 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
     * Visualização de dados.
     * Documentação detalhada.
 
-**3. Tecnologias Utilizadas**
+**3. [Tecnologias Utilizadas](https://github.com/willyandan/radix-challenge/wiki/Tecnologias-Usadas)**
 
 * Linguagens de programação, frameworks, bibliotecas e banco de dados utilizados na construção da solução.
 
-**4. Arquitetura**
+**4. [Arquitetura](https://github.com/willyandan/radix-challenge/wiki/Arquitetura-do-sistema)**
 
 * Descrição da arquitetura em camadas da solução.
     * Camada de Ingestão de Dados.
@@ -30,7 +30,7 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
 
 * Ideias para funcionalidades que podem ser implementadas em futuras versões da solução.
 
-**6. Explicando a Estrutura do Projeto**
+**6. [Explicando a Estrutura do Projeto](https://github.com/willyandan/radix-challenge/wiki/Explicando-a-Estrutura-do-Projeto)**
 
 * Detalhes sobre a organização do código e dos arquivos do projeto.
 
@@ -38,7 +38,7 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
 
 * Descrição da interface do usuário e das tecnologias utilizadas no frontend.
 
-**8. Como Contribuir com o Projeto**
+**8. [Como Contribuir com o Projeto](https://github.com/willyandan/radix-challenge/wiki/Contribuindo-para-o-Desenvolvimento)**
 
    * Diretrizes para contribuir com o desenvolvimento da solução.
    * Adicionar novas features.
@@ -53,12 +53,6 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
 **9. [Endpoints](https://github.com/willyandan/radix-challenge/wiki/Endpoints)**
 
 * Documentação detalhada dos endpoints da API.
-
-**Observações:**
-
-* Este índice será atualizado à medida que novos tópicos forem adicionados à documentação.
-* A documentação está disponível em formato wiki no GitHub: [https://github.com/radixdlt/scrypto-challenges](https://github.com/radixdlt/scrypto-challenges).
-* Sinta-se à vontade para contribuir com a documentação abrindo issues ou pull requests no repositório.
 
 
 ***
