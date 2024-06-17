@@ -40,13 +40,13 @@ Este projeto visa construir uma infraestrutura completa para receber, processar 
 
 **8. Como Contribuir com o Projeto**
 
-* Diretrizes para contribuir com o desenvolvimento da solução.
-    * Adicionar novas features.
-        * Adicionar um Controller
-        * Adicionar uma rota
-        * Adicionar um caso de uso
-        * Adicionar um banco de dados
-        * Adicionar/Implementar um repositório
+   * Diretrizes para contribuir com o desenvolvimento da solução.
+   * Adicionar novas features.
+      * Adicionar um Controller
+      * Adicionar uma rota
+      * Adicionar um caso de uso
+      * Adicionar um banco de dados
+      * Adicionar/Implementar um repositório
     * Corrigir bugs.
     * Refatorar código.
 
